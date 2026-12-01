@@ -1,3 +1,4 @@
+
 # Hi, I'm Elina 👋
 
 ## Data & BI Analyst | Financial & Operations Analytics
@@ -24,6 +25,7 @@ I analyze data to turn raw information into clear business insights, dashboards,
 
 Explore my selected data analytics projects:
 
+- [End-to-End Analytics Projects](https://github.com/ElinaCimsit/End-to-End-Analytics-Projects)
 - [Google Sheets Projects](https://github.com/ElinaCimsit/Google-Sheets-Projects)
 - [Excel Projects](https://github.com/ElinaCimsit/Excel-Projects)
 - [Power BI Projects](https://github.com/ElinaCimsit/Power-BI-Projects)
