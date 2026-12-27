@@ -21,6 +21,16 @@ I analyze data to turn raw information into clear business insights, dashboards,
 
 - Python for Data Analysis
 
+### ⭐ Featured Project
+
+**[Subscription App Analysis](https://github.com/ElinaCimsit/End-to-End-Analytics-Projects/tree/main/Subscription-App-Analysis)**
+
+End-to-end analysis of a subscription-based English-learning app: conversion, revenue, retention, unit economics, and marketing efficiency across six markets.
+
+**Tools:** MySQL, Excel, Tableau
+
+[View the interactive Tableau dashboard](https://public.tableau.com/views/SubscriptionAppAnalysis_17955451079130/BusinessOverview)
+
 ### 📊 Portfolio Projects
 
 Explore my selected data analytics projects:
